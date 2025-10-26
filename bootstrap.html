@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مشروع تخزين الإنترنت - Bootstrap</title>
+  <!-- ربط مكتبة Bootstrap من CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <!-- الهيدر -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand" href="#">مشروع الإنترنت</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">المشاريع</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">تواصل</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- القسم الرئيسي -->
+  <section id="home" class="py-5 text-center bg-white">
+    <div class="container">
+      <h2 class="text-primary mb-3">ملخص المشروع</h2>
+      <p class="lead">مشروع يهدف لتخزين الملفات بطريقة سهلة وسريعة مع إمكانية الوصول من أي جهاز.</p>
+    </div>
+  </section>
+
+  <!-- قسم المشاريع -->
+  <section id="projects" class="py-5">
+    <div class="container">
+      <h2 class="text-center text-primary mb-4">المشاريع</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title text-primary">مشروع 1</h5>
+              <p class="card-text">تخزين الملفات الشخصية مع مزامنة تلقائية.</p>
+              <a href="#" class="btn btn-primary">عرض المشروع</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title text-primary">مشروع 2</h5>
+              <p class="card-text">تخزين سحابي آمن للملفات المهمة.</p>
+              <a href="#" class="btn btn-primary">عرض المشروع</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title text-primary">مشروع 3</h5>
+              <p class="card-text">إمكانية البحث السريع بين الملفات الكبيرة.</p>
+              <a href="#" class="btn btn-primary">عرض المشروع</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم التواصل -->
+  <section id="contact" class="py-5 bg-white">
+    <div class="container">
+      <h2 class="text-center text-primary mb-4">تواصل معنا</h2>
+      <form class="mx-auto" style="max-width:500px;">
+        <div class="mb-3">
+          <label class="form-label">الاسم:</label>
+          <input type="text" class="form-control" placeholder="اكتب اسمك" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">البريد الإلكتروني:</label>
+          <input type="email" class="form-control" placeholder="example@email.com" required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label">رسالتك:</label>
+          <textarea class="form-control" rows="4" placeholder="اكتب رسالتك هنا..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">إرسال</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- الفوتر -->
+  <footer class="text-center py-3 bg-light">
+    زينه حسين 152276
+  </footer>
+
+  <!-- جافاسكربت Bootstrap -->
+  <script sr
